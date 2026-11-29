@@ -22,6 +22,10 @@
   /* hero: click the wordmark */
   $('.word').addEventListener('click', e => confetti(e.clientX, e.clientY, 36));
 
+  /* hero: eight clicks on the t knock it down */
+  const tLetter = $('.l-t'); let tClicks = 0;
+  tLetter.addEventListener('click', () => { if (++tClicks === 8) tLetter.classList.add('fallen'); });
+
   /* per-letter hover + word-wide gradient slices */
   const ls = $$('.l'), wt = $('.word-text');
   const slice = () => {

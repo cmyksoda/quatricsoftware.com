@@ -118,6 +118,9 @@ h1 {
 .l-u.go { animation-name: l-u; transform-origin: 50% 100%; }
 .l-a.go { animation-name: l-a; }
 .l-t.go { animation-name: l-t; transform-origin: 50% 100%; }
+.l-t.fallen { animation: t-fall 1.2s cubic-bezier(.55, 0, 1, .45) forwards; pointer-events: none; }
+@keyframes t-fall { 20% { transform: translateY(-.1em) rotate(-6deg); } to { transform: translateY(14rem) rotate(160deg); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .l-t.fallen { animation: none; opacity: 0; } }
 .l-r.go { animation-name: l-r; transform-origin: 0 100%; }
 .l-i.go { animation-name: l-i; transform-origin: 50% 100%; }
 .l-c.go { animation-name: l-c; }
