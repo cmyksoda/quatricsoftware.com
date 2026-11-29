@@ -22,6 +22,18 @@
   /* hero: click the wordmark */
   $('.word').addEventListener('click', e => confetti(e.clientX, e.clientY, 36));
 
+  /* per-letter hover + word-wide gradient slices */
+  const ls = $$('.l'), wt = $('.word-text');
+  const slice = () => {
+    const x0 = ls[0].offsetLeft, W = wt.offsetWidth;
+    ls.forEach(l => l.style.cssText = `--W:${2 * W}px;--x0:${x0 - l.offsetLeft}px;--x1:${x0 - l.offsetLeft + 2 * W}px`);
+  };
+  slice(); addEventListener('resize', slice); document.fonts && document.fonts.ready.then(slice);
+  if (!reduce) ls.forEach(l => {
+    l.addEventListener('pointerenter', () => l.classList.add('go'));
+    l.addEventListener('animationend', () => l.classList.remove('go'));
+  });
+
   /* rotating taglines */
   const lines = [
     'Innovating the homebrew scene.',
