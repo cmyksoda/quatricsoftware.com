@@ -243,8 +243,8 @@ main {
 .hero {
   padding: clamp(2.4rem, 5.5vw, 4.4rem) 0 clamp(2.2rem, 4.5vw, 3.4rem);
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
-  gap: clamp(1.5rem, 3vw, 2.5rem);
+  grid-template-columns: minmax(0, 1.16fr) minmax(0, .84fr);
+  gap: clamp(1.4rem, 2.8vw, 2.2rem);
   align-items: center;
   border-bottom: 1px solid var(--line);
 }
@@ -391,15 +391,21 @@ h1 {
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: .75rem;
+  gap: .58rem;
   animation: rise 1s .55s both;
+}
+.hero-actions .btn, .hero-actions .btn-ghost {
+  font-size: .88rem;
+  padding: 0 .98rem;
+  gap: .42rem;
 }
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: .48rem;
   min-height: 44px;
-  padding: 0 1.25rem;
+  padding: 0 1.2rem;
   border-radius: 999px;
   background: linear-gradient(135deg, var(--btn-a), var(--btn-b));
   color: #ffffff;
@@ -415,8 +421,9 @@ h1 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: .48rem;
   min-height: 44px;
-  padding: 0 1.1rem;
+  padding: 0 1.05rem;
   border-radius: 999px;
   border: 1px solid var(--line);
   background: var(--surface);
@@ -624,6 +631,9 @@ h2::after {
   opacity: .9;
 }
 .item-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .36rem;
   font-size: .86rem;
   font-weight: 700;
   color: var(--a);
@@ -634,8 +644,9 @@ h2::after {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: .4rem;
   min-height: 30px;
-  padding: 0 .72rem;
+  padding: 0 .76rem;
   border-radius: 999px;
   border: 1px solid var(--a);
   background: color-mix(in srgb, var(--a) 11%, var(--surface));
@@ -1010,12 +1021,14 @@ h2::after {
 }
 .contact a:hover { transform: translateY(-4px); border-color: var(--a); }
 .contact span {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: .38rem;
   font-size: .76rem;
   letter-spacing: .12em;
   text-transform: uppercase;
   color: var(--a);
-  margin-bottom: .2rem;
+  margin-bottom: .25rem;
 }
 
 footer {
