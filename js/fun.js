@@ -169,8 +169,8 @@
     });
   }
 
-  /* Catalog filter (Projects, Recorders, Ports, Themes & Undubs) */
-  const catRows = $$('.cat-row');
+  /* Catalog filter (Projects, Recorders, Ports) */
+  const catRows = $$('#catalog .cat-row');
   const catTabs = $$('#catTabs .tab-btn');
   const catSearch = $('#catSearch');
   const catPlat = $('#catPlat');
