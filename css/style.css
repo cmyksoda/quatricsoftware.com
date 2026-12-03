@@ -277,6 +277,9 @@ h1 {
   position: relative;
   display: inline-block;
   cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
   animation: rise 1s .15s both;
   transition: transform .3s cubic-bezier(.3, 1.8, .5, 1);
 }
@@ -375,6 +378,9 @@ h1 {
   font-size: clamp(1.1rem, 2vw, 1.38rem);
   color: var(--muted);
   cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
   animation: rise 1s .45s both;
 }
 .lede:hover { color: var(--ink); }
@@ -1028,6 +1034,9 @@ footer p { margin: 0; }
   border: none;
   color: inherit;
   font-family: inherit;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
 }
 .quip:hover { color: var(--a); }
 
