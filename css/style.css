@@ -211,17 +211,20 @@ img { max-width: 100%; }
 
 @media (max-width: 960px) {
   .top-inner {
-    grid-template-columns: auto auto;
-    justify-content: space-between;
+    grid-template-columns: minmax(0, 1fr) auto;
     padding: .7rem clamp(1rem, 3.5vw, 2.5rem);
     gap: .4rem .85rem;
   }
+  .brand { justify-self: start; }
+  .theme-btn { justify-self: end; width: fit-content; }
   .primary-nav {
     grid-column: 1 / -1;
     order: 3;
     justify-content: flex-start;
     flex-wrap: nowrap;
     overflow-x: auto;
+    min-width: 0;
+    max-width: 100%;
     scrollbar-width: none;
     gap: 1.1rem;
     padding-bottom: .1rem;
