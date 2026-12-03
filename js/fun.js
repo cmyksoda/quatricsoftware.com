@@ -223,9 +223,9 @@
     });
   });
 
-  /* Backwards-compatible legacy section hashes (#projects, #recorders, #ports, #designs, #undubs) */
+  /* Backwards-compatible legacy section hashes (#projects, #recorders, #ports) */
   function handleLegacyHash() {
-    const map = { '#projects': 'tools', '#recorders': 'recorders', '#ports': 'ports', '#designs': 'media', '#undubs': 'media' };
+    const map = { '#projects': 'tools', '#recorders': 'recorders', '#ports': 'ports' };
     const target = map[location.hash];
     if (!target) return;
     const btn = catTabs.find(b => b.dataset.cat === target);
