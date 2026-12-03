@@ -923,6 +923,9 @@ h2::after {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: .95rem;
 }
+.undub-grid .cat-row { align-items: stretch; }
+.undub-grid .row-body { display: flex; flex-direction: column; height: 100%; }
+.undub-grid .row-foot { margin-top: auto; padding-top: .35rem; }
 @media (max-width: 820px) {
   .undub-grid { grid-template-columns: 1fr; }
 }
