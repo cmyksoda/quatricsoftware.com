@@ -238,20 +238,26 @@ main {
 
 /* Asymmetric Wii Surface Hero + Original Drawn-Out Wordmark */
 .hero {
-  padding: clamp(2.2rem, 5.5vw, 4.2rem) 0 clamp(2rem, 4.5vw, 3.2rem);
+  padding: clamp(2.4rem, 5.5vw, 4.4rem) 0 clamp(2.2rem, 4.5vw, 3.4rem);
   display: grid;
-  grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
-  gap: clamp(1.8rem, 4vw, 3.5rem);
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  gap: clamp(1.5rem, 3vw, 2.5rem);
   align-items: center;
   border-bottom: 1px solid var(--line);
 }
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; }
 }
+.hero-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
 
 .iam {
   margin: 0;
-  font-size: clamp(.9rem, 1.6vw, 1.15rem);
+  font-size: clamp(.98rem, 1.75vw, 1.25rem);
   letter-spacing: .28em;
   text-transform: uppercase;
   color: var(--muted);
@@ -260,7 +266,7 @@ main {
 h1 {
   margin: .08em 0 0;
   font-weight: 700;
-  font-size: clamp(3.3rem, 7.4vw, 6.2rem);
+  font-size: clamp(3.8rem, 8.6vw, 7.1rem);
   line-height: 1;
   letter-spacing: -.03em;
 }
@@ -336,10 +342,10 @@ h1 {
 }
 .swash {
   display: block;
-  font-size: clamp(3.3rem, 7.4vw, 6.2rem);
+  font-size: clamp(3.8rem, 8.6vw, 7.1rem);
   width: 3.2em;
   height: .352em;
-  margin: .02em 0 0;
+  margin: .02em auto 0;
   overflow: visible;
   fill: url(#swash-ink);
 }
@@ -363,7 +369,7 @@ h1 {
 .lede {
   margin: 1rem 0 0;
   max-width: 38ch;
-  font-size: clamp(1.02rem, 1.8vw, 1.24rem);
+  font-size: clamp(1.1rem, 2vw, 1.38rem);
   color: var(--muted);
   cursor: pointer;
   animation: rise 1s .45s both;
@@ -371,10 +377,11 @@ h1 {
 .lede:hover { color: var(--ink); }
 
 .hero-actions {
-  margin-top: 1.35rem;
+  margin-top: 1.45rem;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: .75rem;
   animation: rise 1s .55s both;
 }
@@ -970,8 +977,8 @@ h2::after {
   margin: 1.25rem 0 0;
   padding: 0;
   display: grid;
-  grid-template-columns: 1.32fr 1.02fr 1.14fr .72fr 1.18fr;
-  gap: .85rem;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: .75rem;
 }
 @media (max-width: 1180px) {
   .contact {
@@ -981,8 +988,8 @@ h2::after {
 .contact a {
   display: block;
   height: 100%;
-  padding: 1rem 1.1rem;
-  font-size: .9rem;
+  padding: .95rem .8rem;
+  font-size: .81rem;
   text-decoration: none;
   overflow-wrap: anywhere;
   background: var(--surface);
