@@ -384,19 +384,6 @@ h1 {
   transition: border-color .18s, transform .18s var(--ease);
 }
 .btn-ghost:hover { border-color: var(--a); transform: translateY(-2px); }
-.text-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0 .35rem;
-  color: var(--a);
-  font-weight: 700;
-  font-size: .92rem;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  white-space: nowrap;
-}
-.text-link:hover { color: var(--b); }
 
 /* Right Hero: 2x2 Wii Surface Category Summary Tiles */
 .hero-tiles {
@@ -490,7 +477,7 @@ h2::after {
 }
 .sec-note a { color: var(--a); font-weight: 700; text-underline-offset: 3px; }
 
-/* Selected Software 6-Card Bento */
+/* Selected Software 1x4 Row */
 .bento {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -513,10 +500,6 @@ h2::after {
   background: var(--surface);
   box-shadow: var(--shadow);
   transition: transform .3s cubic-bezier(.3, 1.5, .5, 1), border-color .25s;
-}
-.feat-lead { grid-column: span 2; }
-@media (max-width: 560px) {
-  .feat-lead { grid-column: span 1; }
 }
 .feat-tile::before {
   content: "";
